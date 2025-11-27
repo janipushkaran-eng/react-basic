@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+
+h1{
+  background-color: rgb(255, 248, 220);
+  color: blueviolet;
+  text-align: center;
+}
+h2{
+  color: rgb(45, 12, 77);
+  font-style: italic;
+  font-size: medium;
+  font-weight: bold;
+  text-align: center;
+  
+}
+body{
+  background: url('images/img8.avif');
+  background-repeat: no-repeat;
+  background-size: cover;
+}
